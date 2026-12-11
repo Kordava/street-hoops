@@ -69,9 +69,8 @@ export function createOnlineScreen(ctx) {
     if (ctx.offline) {
       ctx.showModal(
         'online',
-        `<h2>RANKED ONLINE</h2><p>Open the hosted website to play against real opponents and save your progress.</p><button id="hostedLink" class="primary">OPEN ONLINE WEBSITE</button>`,
+        `<h2>RANKED ONLINE</h2><p>Open Street Hoops through a running server to play against real opponents and save your progress.</p>`,
       );
-      ctx.$('hostedLink').onclick = () => (location.href = 'https://street-hoops.onrender.com');
       return;
     }
     ctx.showModal(

@@ -42,8 +42,8 @@ From `app/`, after `npm ci`:
 - `npm run build:offline` writes the standalone HTML to `app/dist/offline/`.
 - `npm run test:browser` checks that the web and offline renderers start in headless Chrome with WebGL disabled. It starts its own local server and expects both builds to exist. The interactive shot sequence is listed under [Run and verify the demo](#run-and-verify-the-demo).
 
-The [Dockerfile](app/Dockerfile) expects `app/` as its build context. See the [build toolchain decision](app/docs/adr/002-build-toolchain.md) for the reasoning behind both outputs.
+The web bundle and the offline HTML use the same browser code. The offline build includes the JavaScript and CSS in one file. The [Dockerfile](app/Dockerfile) expects `app/` as its build context and serves the web bundle.
 
 ## Source and assets
 
-This edition is based on the maintained Street Hoops Next Generation source tree. The courts, player models, and cosmetics are drawn procedurally by the game. The screenshot was captured from this edition with a test profile. The portfolio license and publication rights are pending owner review.
+The game is based on the Street Hoops source tree. It draws its courts, player models, and cosmetics procedurally. The screenshot shows the training court with a test profile. The portfolio license and publication rights are pending owner review.
